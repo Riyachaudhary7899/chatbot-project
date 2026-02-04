@@ -1,0 +1,30 @@
+{
+    "intents": [
+      {
+        "tag": "greeting",
+        "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening"],
+        "responses": ["Hello! How can I help you?", "Hi there!", "Hey! What can I do for you?"]
+      },
+      {
+        "tag": "goodbye",
+        "patterns": ["Bye", "See you", "Goodbye", "Exit"],
+        "responses": ["Goodbye! Have a nice day 😊", "See you soon!", "Bye! Take care"]
+      },
+      {
+        "tag": "thanks",
+        "patterns": ["Thanks", "Thank you", "Thanks a lot"],
+        "responses": ["You're welcome!", "Happy to help 😊"]
+      },
+      {
+        "tag": "ai",
+        "patterns": ["What is AI?", "Define artificial intelligence", "Explain AI"],
+        "responses": ["AI stands for Artificial Intelligence. It enables machines to think and learn like humans."]
+      },
+      {
+        "tag": "ml",
+        "patterns": ["What is machine learning?", "Explain ML"],
+        "responses": ["Machine Learning is a subset of AI that allows systems to learn from data."]
+      }
+    ]
+  }
+  
